@@ -1,16 +1,30 @@
-&#x20;\<div align="center">
 
-# 🍰 BriefReady
+<div align="center">
+
+# BriefReady
 
 ### Turn client messages into clear project briefs — without guessing.
 
 **Understand better. Clarify faster. Start projects with confidence.**
 
-\<p>   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React"/>   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>   \<img src="[https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge](https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge)" alt="Groq"/>   \<img src="[https://img.shields.io/badge/Status-Live-success?style=for-the-badge](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)" alt="Live"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" alt="Live"/>
+</p>
 
-\<p>   \<a href="[https://briefready-omega-one.vercel.app](https://briefready-omega-one.vercel.app)">\<strong>🌐 Live Demo\</strong>\</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/uma-289/briefready](https://github.com/uma-289/briefready)">\<strong>💻 Source Code\</strong>\</a>   \&nbsp; | \&nbsp;   \<a href="[https://briefready-api-fum9.onrender.com/api/health](https://briefready-api-fum9.onrender.com/api/health)">\<strong>⚡ API Health\</strong>\</a> \</p>
+<p>
+  <a href="https://briefready-omega-one.vercel.app">🌐 Live Demo</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/uma-289/briefready">💻 Source Code</a>
+  &nbsp; | &nbsp;
+  <a href="https://briefready-api-fum9.onrender.com/api/health">⚡ API Health</a>
+</p>
 
-\</div>
+</div>
+
+
 
 ---
 
