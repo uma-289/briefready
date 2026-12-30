@@ -303,10 +303,10 @@ BriefReady aims to make project communication clearer and reduce misunderstandin
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Built with ❤️ for clearer client communication.
 
 **BriefReady — Clarify Before You Create.**
 
-\</div>
+</div>
